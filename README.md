@@ -1,4 +1,4 @@
-# Bike Buyers Analysis Dashboard (Excel)
+# Bike Buyers Analysis Dashboard
 [![Microsoft Excel](https://img.shields.io/badge/Data%20Analysis-Excel-217346?logo=microsoftexcel&logoColor=white)](https://www.microsoft.com/microsoft-365/excel)
 
 ---
