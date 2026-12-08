@@ -2,7 +2,7 @@
 [![Microsoft Excel](https://img.shields.io/badge/Data%20Analysis-Excel-217346?logo=microsoftexcel&logoColor=white)](https://www.microsoft.com/microsoft-365/excel)
 
 ---
-## Overview
+## Project Overview
 An interactive Microsoft Excel dashboard designed to explore customer demographics, education attainment, occupation distribution, income patterns, and regional concentration across **1,000 bike buyers**.
 
 ## Dashboard Preview
