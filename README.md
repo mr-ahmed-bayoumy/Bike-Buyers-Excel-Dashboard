@@ -37,5 +37,5 @@ An interactive Microsoft Excel dashboard designed to explore customer demographi
 
 ---
 ## Author
-* **Ahmed Bayoumy** — Data Analyst & Power BI Developer
-* [LinkedIn Profile](https://www.linkedin.com/) | [GitHub Portfolio](https://github.com/)
+* **Ahmed Bayoumy** — Data Analyst | Power BI Developer
+* [LinkedIn Profile](https://www.linkedin.com/in/ahmed-mahmoud-bayoumy) | [GitHub Portfolio](https://github.com/mr-ahmed-bayoumy)
